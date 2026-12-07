@@ -1,16 +1,16 @@
 ﻿Reported Cause (standardised),Number of Accidents,People Killed,People Injured
-Overspeeding,394,1074,1090
-Building collapse,379,581,267
-Overturning,376,1273,1864
-Fire,259,478,281
-Driver lost control,208,365,732
+Overspeeding,396,1086,1091
+Building collapse,381,581,267
+Overturning,377,1274,1894
+Fire,261,478,281
+Driver lost control,209,371,732
 Hit while on track,188,988,29
 Head-on collision,167,622,790
 Explosion / blast,132,617,268
 Hit divider or barrier,127,184,197
 Derailment,125,26,197
 Struck by falling material,90,151,399
-Bridge or flyover failure,87,114,200
+Bridge or flyover failure,89,114,200
 Hit stationary vehicle,67,182,460
 Slab or roof collapse,65,110,136
 Electrocution,62,132,83
@@ -36,7 +36,7 @@ Stampede,8,84,60
 Shuttering / formwork failure,8,53,11
 Rear-end collision,7,9,47
 Road cave-in or subsidence,6,0,0
-Demolition failure,5,0,0
+Demolition failure,4,0,0
 Scaffolding failure,3,6,22
 Septic tank / sewer,3,3,0
 Driver fatigue,3,2,23
@@ -45,7 +45,7 @@ Wet or slippery road,3,0,7
 Aircraft technical failure,2,0,6
 Fall from height,1,5,0
 Machinery entrapment,1,3,0
-Not stated,7081,18732,11806
-TOTAL,10247,26717,19845
+Not stated,7314,19879,12957
+TOTAL,10489,27883,21027
 
-"Cause identified for 3166 of 10247 accidents (30%). Causes are as first reported, not verified.",,,
+"Cause identified for 3175 of 10489 accidents (30%). Causes are as first reported, not verified.",,,
