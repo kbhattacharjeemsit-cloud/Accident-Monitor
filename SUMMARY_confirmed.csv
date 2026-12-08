@@ -1,5 +1,5 @@
 ﻿City,Accident Type,Sector (others only),Number of Accidents,Near Misses,Fatal Accidents,Injury-only Accidents,People Killed,People Injured
-Assam,roadway,,28,0,28,0,342,135
+Assam,roadway,,29,0,29,0,346,135
 Delhi,old structure collapse,,61,4,57,0,296,70
 Delhi,roadway,,41,1,37,3,279,67
 Jharkhand,roadway,,38,0,38,0,279,60
@@ -7,7 +7,7 @@ Madhya Pradesh,roadway,,26,1,24,1,276,202
 Aligarh,roadway,,7,0,7,0,214,2
 Agra,train,,3,1,2,0,201,0
 Moradabad,roadway,,11,0,10,1,189,24
-Rajasthan,roadway,,39,0,38,1,181,129
+Rajasthan,roadway,,40,0,39,1,182,129
 Supaul,roadway,,9,0,9,0,172,11
 Ranchi,roadway,,7,0,7,0,169,4
 Uttarakhand,roadway,,27,1,26,0,163,211
@@ -25,18 +25,18 @@ Saharanpur,others,factory manufacturing,2,0,2,0,102,0
 Ghatkesar,train,,2,0,2,0,101,0
 Medchal,train,,2,0,1,1,100,108
 Dewas,old structure collapse,,1,0,1,0,100,0
+Sirmaur,roadway,,5,0,5,0,92,14
 Uttar Pradesh,roadway,,16,0,15,1,91,109
 Satna,roadway,,6,1,5,0,90,24
 Maharashtra,others,factory manufacturing,1,0,1,0,90,0
 Mumbai,others,fire,2,0,1,1,89,96
-Sirmaur,roadway,,4,0,4,0,88,14
 Kanpur,roadway,,27,0,27,0,87,55
 Chhattisgarh,roadway,,20,0,19,1,83,107
 Barabanki,roadway,,15,0,14,1,77,57
 Pune,roadway,,28,1,26,1,76,24
 Bhopal,roadway,,5,0,2,3,76,7
 Karnataka,roadway,,23,1,22,0,75,71
-Telangana,roadway,,21,0,20,1,75,156
+Telangana,roadway,,21,0,20,1,75,136
 Banga,roadway,,2,0,2,0,74,0
 Unnao,roadway,,13,0,13,0,72,28
 Bhandara,roadway,,4,0,4,0,71,14
@@ -96,12 +96,12 @@ Vadodara,roadway,,7,0,7,0,27,53
 Forbesganj,roadway,,1,0,1,0,27,0
 Kaithal,roadway,,15,0,15,0,26,15
 Patna,roadway,,14,1,12,1,26,24
+Himachal Pradesh,roadway,,6,0,5,1,26,57
 Kota,roadway,,6,0,6,0,26,11
 Lucknow,roadway,,21,2,18,1,25,12
 Hathras,roadway,,16,0,14,2,25,62
 Ahmedabad,roadway,,13,0,11,2,25,18
 Faridabad,roadway,,12,0,12,0,25,5
-Himachal Pradesh,roadway,,5,0,4,1,25,57
 Bengaluru,roadway,,15,0,15,0,24,129
 Mathura,roadway,,14,0,14,0,24,36
 Jaipur,roadway,,12,0,12,0,24,34
@@ -324,6 +324,7 @@ Latur,roadway,,4,0,3,1,7,29
 Sirhind,roadway,,4,0,4,0,7,30
 Udhampur,roadway,,4,0,4,0,7,46
 Yamunanagar,train,,4,0,4,0,7,0
+Belagavi,roadway,,3,0,3,0,7,0
 Chhatarpur,roadway,,3,0,2,1,7,28
 Gujarat,others,factory manufacturing,3,0,3,0,7,0
 Srinagar,roadway,,3,0,3,0,7,5
@@ -359,7 +360,6 @@ Haldwani,roadway,,3,0,3,0,6,4
 Sambhal,train,,3,0,3,0,6,0
 Ahmedabad,old structure collapse,,2,0,2,0,6,6
 Ashoknagar,roadway,,2,0,2,0,6,5
-Belagavi,roadway,,2,0,2,0,6,0
 Fazilka,roadway,,2,0,2,0,6,11
 Indore,construction ongoing,,2,0,2,0,6,5
 Jharkhand,others,mining quarry,2,0,2,0,6,3
@@ -372,6 +372,7 @@ Surat,old structure collapse,,2,0,2,0,6,0
 Uttarakhand,aviation,,2,0,1,1,6,6
 Vidisha,roadway,,2,0,2,0,6,2
 Akola,roadway,,1,0,1,0,6,1
+Chainpur,port maritime,,1,0,1,0,6,0
 Chamoli,aviation,,1,0,1,0,6,0
 Manoharpur,train,,1,0,1,0,6,0
 Nerul,roadway,,1,0,1,0,6,1
@@ -734,6 +735,7 @@ Nagpur,construction ongoing,,1,0,1,0,2,2
 Nashik,old structure collapse,,1,0,1,0,2,0
 Navsari,roadway,,1,0,1,0,2,5
 Nawanshahr,roadway,,1,0,1,0,2,3
+Nirmal,roadway,,1,0,1,0,2,0
 Odisha,others,gas cylinder,1,0,1,0,2,0
 Pali,old structure collapse,,1,0,1,0,2,0
 Palwal,train,,1,0,1,0,2,0
@@ -822,7 +824,6 @@ Bhim,roadway,,1,0,1,0,1,0
 Bhiwadi,old structure collapse,,1,0,1,0,1,5
 Bhiwadi,others,factory manufacturing,1,0,1,0,1,0
 Biaora,roadway,,1,0,1,0,1,4
-Bicholim,roadway,,1,0,1,0,1,0
 Bihar,others,agriculture,1,0,1,0,1,1
 Bihar,others,factory manufacturing,1,0,1,0,1,0
 Bilaspur,old structure collapse,,1,0,1,0,1,2
@@ -1001,6 +1002,7 @@ Solapur,aviation,,1,0,1,0,1,0
 Sonipat,train,,1,0,1,0,1,0
 Srikalahasti,roadway,,1,0,1,0,1,0
 Sultanpur,train,,1,0,1,0,1,0
+Sundargarh,roadway,,1,0,1,0,1,0
 Supaul,old structure collapse,,1,0,1,0,1,0
 Supaul,construction ongoing,,1,0,1,0,1,0
 Surajpur,others,factory manufacturing,1,0,1,0,1,3
