@@ -1,32 +1,32 @@
 ﻿Reported Cause (standardised),Number of Accidents,People Killed,People Injured
-Overspeeding,410,1157,1100
-Overturning,408,1338,2033
+Overspeeding,415,1153,1101
+Overturning,414,1360,2079
 Building collapse,381,573,246
-Fire,270,481,281
+Fire,272,486,281
 Driver lost control,213,374,733
-Hit while on track,196,1152,29
-Head-on collision,175,645,838
-Explosion / blast,137,617,274
+Hit while on track,198,1152,29
+Head-on collision,176,653,856
+Explosion / blast,138,618,287
+Hit divider or barrier,136,186,203
 Derailment,132,26,250
-Hit divider or barrier,131,184,202
 Bridge or flyover failure,96,129,220
-Struck by falling material,92,152,399
-Hit stationary vehicle,70,201,430
+Struck by falling material,93,154,399
+Hit stationary vehicle,71,205,430
 Slab or roof collapse,67,109,178
 Electrocution,62,132,83
-Pothole or bad road,52,90,63
+Pothole or bad road,53,91,63
 Crane failure,47,149,312
 Brake failure,38,20,96
 Wall collapse,29,41,21
 Cylinder or LPG explosion,26,49,109
-Fog or poor visibility,25,27,43
-Gas leak,21,50,9
+Fog or poor visibility,26,28,43
+Gas leak,22,50,9
 Drunk driving,21,4,21
 Tyre burst,20,68,8
+Boiler explosion,19,44,47
 Level crossing,18,63,6
-Boiler explosion,18,44,47
+Vehicle fell into gorge or water,18,63,82
 Drowning,18,36,0
-Vehicle fell into gorge or water,17,61,82
 Wrong-side driving,16,25,21
 Suffocation / toxic fumes,14,41,0
 Overloading,11,47,9
@@ -36,7 +36,7 @@ Stampede,8,84,60
 Shuttering / formwork failure,8,53,11
 Rear-end collision,8,9,47
 Road cave-in or subsidence,7,0,0
-Septic tank / sewer,5,7,0
+Septic tank / sewer,6,8,0
 Demolition failure,5,0,0
 Driver fatigue,4,2,31
 Scaffolding failure,3,6,22
@@ -45,7 +45,7 @@ Wet or slippery road,3,0,7
 Aircraft technical failure,2,0,6
 Fall from height,1,5,0
 Machinery entrapment,1,3,0
-Not stated,7720,21006,13218
-TOTAL,11028,29446,21610
+Not stated,7783,21329,13469
+TOTAL,11121,29814,21940
 
-"Cause identified for 3308 of 11028 accidents (29%). Causes are as first reported, not verified.",,,
+"Cause identified for 3338 of 11121 accidents (30%). Causes are as first reported, not verified.",,,
