@@ -15,7 +15,7 @@ Uttarakhand,roadway,,28,1,27,0,166,216
 Maharashtra,roadway,,29,2,27,0,148,87
 Kannauj,roadway,,15,0,13,2,141,144
 Sagar,roadway,,9,0,8,1,133,35
-Gujarat,roadway,,26,0,26,0,126,255
+Gujarat,roadway,,27,0,27,0,130,255
 Garhwa,roadway,,3,0,3,0,121,0
 Madhupur,roadway,,2,0,2,0,117,3
 Rewari,roadway,,7,0,6,1,112,18
@@ -189,7 +189,7 @@ Basti,roadway,,11,0,10,1,14,7
 Darbhanga,roadway,,11,0,10,1,14,2
 Giridih,roadway,,10,0,10,0,14,15
 Siddipet,roadway,,9,0,9,0,14,0
-Assam,train,,8,0,4,4,14,117
+Assam,train,,8,0,4,4,14,115
 Chennai,roadway,,8,0,7,1,14,4
 Fatehpur,roadway,,8,0,8,0,14,52
 Palamu,roadway,,8,0,8,0,14,14
@@ -292,13 +292,13 @@ Chhapra,roadway,,5,0,5,0,8,3
 Mahendragarh,roadway,,5,0,5,0,8,28
 Perambalur,roadway,,4,0,3,1,8,19
 Simdega,roadway,,4,0,4,0,8,2
+Thane,old structure collapse,,4,0,2,2,8,12
 Balod,roadway,,3,0,3,0,8,8
 Balotra,roadway,,3,0,3,0,8,3
 Bhilwara,roadway,,3,0,3,0,8,0
 Raisen,roadway,,3,0,3,0,8,1
 Ropar,roadway,,3,0,3,0,8,0
 Surendranagar,roadway,,3,0,2,1,8,17
-Thane,old structure collapse,,3,0,2,1,8,11
 Baharampur,train,,2,0,2,0,8,0
 Coimbatore,roadway,,2,0,2,0,8,0
 Dharmapuri,roadway,,2,0,2,0,8,0
@@ -439,6 +439,7 @@ Surat,others,factory manufacturing,2,0,2,0,5,0
 Tamil Nadu,old structure collapse,,2,0,2,0,5,5
 Vijayawada,roadway,,2,0,2,0,5,0
 Andhra Pradesh,construction ongoing,,1,0,1,0,5,3
+Asansol,others,mining quarry,1,0,1,0,5,0
 Assam,aviation,,1,0,1,0,5,0
 Bhiwandi,roadway,,1,0,1,0,5,0
 Bihar,others,fire,1,0,1,0,5,0
