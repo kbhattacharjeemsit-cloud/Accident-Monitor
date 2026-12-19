@@ -1,35 +1,35 @@
 ﻿Reported Cause (standardised),Number of Accidents,People Killed,People Injured
-Overspeeding,428,1163,1102
-Overturning,424,1382,2107
-Building collapse,387,606,258
-Fire,282,487,281
-Driver lost control,223,385,800
-Hit while on track,204,1159,29
-Head-on collision,182,678,903
-Explosion / blast,153,704,289
+Overspeeding,432,1278,1103
+Overturning,424,1370,2107
+Building collapse,386,606,256
+Fire,284,488,281
+Driver lost control,222,385,794
+Hit while on track,207,1161,29
+Head-on collision,184,704,907
+Explosion / blast,161,782,289
 Hit divider or barrier,140,193,206
-Derailment,135,26,248
+Derailment,132,26,278
 Bridge or flyover failure,100,132,220
 Struck by falling material,97,184,416
 Hit stationary vehicle,77,215,431
-Slab or roof collapse,70,114,173
+Slab or roof collapse,71,114,175
 Electrocution,64,133,83
 Pothole or bad road,54,92,63
 Crane failure,51,151,333
-Brake failure,41,22,113
-Fog or poor visibility,38,58,73
+Brake failure,42,22,125
+Fog or poor visibility,41,66,77
 Wall collapse,30,41,21
 Cylinder or LPG explosion,26,49,109
-Gas leak,23,50,15
+Gas leak,24,52,15
+Tyre burst,23,69,12
 Drunk driving,21,4,21
-Tyre burst,20,68,8
 Boiler explosion,20,44,47
 Drowning,19,36,0
 Level crossing,18,63,6
 Vehicle fell into gorge or water,18,63,82
 Wrong-side driving,18,33,23
 Suffocation / toxic fumes,14,41,0
-Overloading,11,47,9
+Overloading,12,21,9
 Lift / hoist failure,10,179,13
 Excavation or trench collapse,9,7,40
 Stampede,8,84,60
@@ -45,7 +45,7 @@ Wet or slippery road,3,0,7
 Aircraft technical failure,2,0,6
 Fall from height,1,5,0
 Machinery entrapment,1,3,0
-Not stated,7925,22415,13701
-TOTAL,11391,31194,22419
+Not stated,8017,22823,13738
+TOTAL,11507,31797,22505
 
-"Cause identified for 3466 of 11391 accidents (30%). Causes are as first reported, not verified.",,,
+"Cause identified for 3490 of 11507 accidents (30%). Causes are as first reported, not verified.",,,

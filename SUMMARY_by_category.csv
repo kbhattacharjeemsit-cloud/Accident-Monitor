@@ -1,9 +1,9 @@
 ﻿Accident Type,Number of Accidents,Fatal Accidents,Injury-only Accidents,Near Misses,People Killed,People Injured
-roadway,7295,4930,547,61,19432,16315
-train,1315,553,73,108,4644,2270
-others,1372,698,57,27,4099,1250
-old structure collapse,914,357,74,46,1792,1659
-construction ongoing,372,186,43,8,721,803
-port maritime,90,37,0,2,462,116
-aviation,33,11,1,2,44,6
-TOTAL,11391,6772,795,254,31194,22419
+roadway,7361,4967,551,61,19791,16356
+train,1328,562,72,109,4708,2308
+others,1399,711,57,28,4288,1252
+old structure collapse,921,359,75,46,1794,1662
+construction ongoing,374,187,43,8,722,805
+port maritime,90,36,0,2,450,116
+aviation,34,11,1,2,44,6
+TOTAL,11507,6833,799,256,31797,22505
