@@ -3,22 +3,22 @@ Overspeeding,438,1288,1111
 Overturning,436,1391,2195
 Building collapse,388,606,256
 Fire,296,530,399
-Driver lost control,224,385,778
+Driver lost control,225,385,778
 Hit while on track,210,1267,29
 Head-on collision,187,712,949
-Explosion / blast,167,783,292
+Explosion / blast,168,783,292
 Hit divider or barrier,142,195,208
 Derailment,138,22,189
-Bridge or flyover failure,100,132,230
-Struck by falling material,99,188,421
+Bridge or flyover failure,102,132,230
+Struck by falling material,100,188,421
 Hit stationary vehicle,79,219,441
 Slab or roof collapse,72,115,175
 Electrocution,64,133,83
 Pothole or bad road,55,93,63
-Crane failure,53,152,333
+Crane failure,54,152,339
 Fog or poor visibility,49,119,99
 Brake failure,43,22,129
-Wall collapse,30,41,21
+Wall collapse,31,41,21
 Cylinder or LPG explosion,27,51,135
 Tyre burst,25,69,13
 Gas leak,25,57,15
@@ -39,13 +39,13 @@ Road cave-in or subsidence,7,0,0
 Septic tank / sewer,6,8,1
 Driver fatigue,5,2,38
 Demolition failure,5,0,0
+Launching girder / segment failure,4,0,14
 Wet or slippery road,4,0,7
 Scaffolding failure,3,6,22
-Launching girder / segment failure,3,0,12
 Aircraft technical failure,2,0,6
 Fall from height,1,5,0
 Machinery entrapment,1,3,0
-Not stated,7952,21431,12849
-TOTAL,11522,30663,21858
+Not stated,8254,23499,14576
+TOTAL,11832,32731,23593
 
-"Cause identified for 3570 of 11522 accidents (30%). Causes are as first reported, not verified.",,,
+"Cause identified for 3578 of 11832 accidents (30%). Causes are as first reported, not verified.",,,
