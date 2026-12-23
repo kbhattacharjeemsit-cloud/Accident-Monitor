@@ -1,6 +1,6 @@
 ﻿City,Accident Type,Sector (others only),Number of Accidents,Near Misses,Fatal Accidents,Injury-only Accidents,People Killed,People Injured
 Madhya Pradesh,roadway,,29,1,27,1,332,214
-Delhi,roadway,,51,1,46,4,327,189
+Delhi,roadway,,51,1,46,4,320,189
 Assam,roadway,,27,0,27,0,299,135
 Delhi,old structure collapse,,61,4,57,0,295,74
 Jharkhand,roadway,,42,0,42,0,294,67
@@ -23,7 +23,7 @@ Garhwa,roadway,,4,0,4,0,122,0
 Madhupur,roadway,,2,0,2,0,117,3
 Rewari,roadway,,8,0,7,1,113,18
 Maihar,roadway,,2,0,1,1,112,10
-Mumbai,train,,10,2,5,3,107,17
+Mumbai,train,,11,2,5,4,107,19
 Dewas,old structure collapse,,2,0,2,0,106,0
 Punjab,roadway,,30,1,29,0,104,97
 Moradabad,old structure collapse,,4,1,3,0,103,1
@@ -39,7 +39,7 @@ Mumbai,others,fire,2,0,1,1,89,96
 Karnataka,roadway,,25,1,24,0,87,129
 Andhra Pradesh,roadway,,20,0,20,0,86,30
 Chhattisgarh,roadway,,20,0,19,1,83,107
-Unnao,roadway,,16,0,16,0,77,28
+Unnao,roadway,,17,0,17,0,80,28
 Barabanki,roadway,,15,0,14,1,77,57
 Bhopal,roadway,,6,0,3,3,77,11
 Telangana,roadway,,21,0,20,1,75,136
@@ -90,11 +90,11 @@ Jaipur,roadway,,15,0,15,0,33,34
 Chamba,roadway,,6,0,6,0,33,26
 Nagar,roadway,,11,1,9,1,32,45
 Lucknow,roadway,,24,2,21,1,31,17
-Bengaluru,roadway,,18,0,18,0,31,129
+Bengaluru,roadway,,18,0,18,0,31,131
 Azamgarh,roadway,,17,0,17,0,31,42
-Sultanpur,roadway,,17,0,17,0,31,38
 Sambhal,roadway,,14,0,14,0,31,14
 Kolkata,roadway,,5,0,5,0,31,25
+Sultanpur,roadway,,17,0,17,0,30,38
 Ahmedabad,roadway,,15,0,13,2,30,18
 Greater Noida,roadway,,8,0,7,1,30,6
 Kolkata,old structure collapse,,5,0,5,0,30,34
@@ -102,6 +102,8 @@ Kasganj,train,,1,0,1,0,30,0
 Ratlam,old structure collapse,,1,0,1,0,30,2
 Hyderabad,roadway,,19,0,17,2,29,25
 Hathras,roadway,,17,0,15,2,29,62
+Faridabad,roadway,,14,0,14,0,29,11
+Baghpat,roadway,,11,0,9,2,29,101
 Kota,roadway,,9,0,9,0,29,13
 Patna,roadway,,16,1,14,1,28,25
 Pilibhit,roadway,,16,0,13,3,28,25
@@ -113,8 +115,6 @@ Forbesganj,roadway,,1,0,1,0,27,0
 Bahraich,roadway,,18,0,16,2,26,63
 Prayagraj,roadway,,17,0,16,1,26,29
 Kaithal,roadway,,15,0,15,0,26,15
-Faridabad,roadway,,13,0,13,0,26,5
-Baghpat,roadway,,10,0,8,2,26,96
 Himachal Pradesh,roadway,,6,0,5,1,26,57
 Haryana,roadway,,14,0,11,3,25,185
 Jammu,roadway,,13,0,11,2,25,49
@@ -159,8 +159,8 @@ Tarn Taran,roadway,,6,0,6,0,19,42
 Maharashtra,train,,3,1,2,0,19,14
 Bengaluru,others,factory manufacturing,1,0,1,0,19,0
 Bhadohi,roadway,,9,0,9,0,18,6
+Surat,roadway,,8,1,5,2,18,61
 Odisha,roadway,,7,0,7,0,18,9
-Surat,roadway,,7,1,5,1,18,59
 Dausa,roadway,,6,0,6,0,18,89
 Rishikesh,roadway,,6,0,6,0,18,50
 Tamil Nadu,others,factory manufacturing,5,0,5,0,18,0
@@ -197,7 +197,7 @@ Jajpur,roadway,,1,0,1,0,15,15
 Basti,roadway,,11,0,10,1,14,7
 Ayodhya,roadway,,10,0,10,0,14,20
 Giridih,roadway,,10,0,10,0,14,15
-Fatehpur,roadway,,8,0,8,0,14,52
+Fatehpur,roadway,,9,0,8,1,14,56
 Palamu,roadway,,8,0,8,0,14,14
 Buxar,roadway,,7,0,6,1,14,32
 Rampur,roadway,,7,0,7,0,14,24
@@ -359,6 +359,7 @@ Yamunanagar,train,,4,0,4,0,7,0
 Bharthana,train,,3,0,3,0,7,0
 Bilaspur,train,,3,1,2,0,7,0
 Chhatarpur,roadway,,3,0,2,1,7,28
+Durgapur,others,factory manufacturing,3,0,3,0,7,0
 Mizoram,roadway,,3,0,3,0,7,1
 Srinagar,roadway,,3,0,3,0,7,5
 Vellore,construction ongoing,,3,0,3,0,7,22
@@ -573,7 +574,6 @@ Damoh,roadway,,2,0,2,0,3,2
 Datia,roadway,,2,0,2,0,3,0
 Dhule,roadway,,2,0,1,1,3,45
 Durg,roadway,,2,0,2,0,3,6
-Durgapur,others,factory manufacturing,2,0,2,0,3,0
 Gooty,roadway,,2,0,2,0,3,0
 Gujarat,construction ongoing,,2,0,1,1,3,4
 Guna,train,,2,0,2,0,3,0
@@ -608,6 +608,7 @@ Chhattisgarh,others,factory manufacturing,1,0,1,0,3,0
 Chittorgarh,roadway,,1,0,1,0,3,0
 Chittorgarh,old structure collapse,,1,0,1,0,3,9
 Dhanera,roadway,,1,0,1,0,3,0
+Durgapur,construction ongoing,,1,0,1,0,3,17
 Egra,roadway,,1,0,1,0,3,0
 Harda,roadway,,1,0,1,0,3,0
 Igatpuri,roadway,,1,0,1,0,3,0
@@ -735,6 +736,7 @@ Chirgaon,roadway,,1,0,1,0,2,1
 Chitradurga,roadway,,1,0,1,0,2,26
 Cuttack,roadway,,1,0,1,0,2,0
 Dabhoi,roadway,,1,0,1,0,2,0
+Davangere,roadway,,1,0,1,0,2,4
 Dhandhuka,train,,1,0,1,0,2,0
 Dhar,others,factory manufacturing,1,0,1,0,2,0
 Dongargarh,train,,1,0,1,0,2,0
@@ -1147,6 +1149,7 @@ Dhamtari,old structure collapse,,1,0,0,1,0,2
 Dhamtari,others,agriculture,1,0,0,1,0,3
 Dhanbad,train,,1,1,0,0,0,0
 Dhanbad,construction ongoing,,1,1,0,0,0,0
+Dhanbad,others,mining quarry,1,0,0,1,0,15
 Dharashiv,roadway,,1,0,0,1,0,27
 Durg,others,factory manufacturing,1,1,0,0,0,0
 Fazilka,construction ongoing,,1,0,0,1,0,20
