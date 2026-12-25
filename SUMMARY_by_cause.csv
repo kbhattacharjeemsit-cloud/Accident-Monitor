@@ -1,51 +1,51 @@
 ﻿Reported Cause (standardised),Number of Accidents,People Killed,People Injured
-Overspeeding,439,1288,1113
-Overturning,438,1397,2195
+Overspeeding,458,1421,1202
+Overturning,455,1451,2254
 Building collapse,389,606,256
-Fire,296,530,399
-Driver lost control,225,385,778
-Hit while on track,210,1267,29
-Head-on collision,188,718,953
-Explosion / blast,176,783,307
-Hit divider or barrier,142,195,208
-Derailment,141,22,189
-Bridge or flyover failure,102,132,230
-Struck by falling material,100,188,421
-Hit stationary vehicle,79,219,441
-Slab or roof collapse,72,115,175
-Electrocution,65,133,83
+Fire,299,530,399
+Driver lost control,236,426,946
+Hit while on track,214,1272,29
+Head-on collision,194,725,953
+Explosion / blast,180,783,307
+Hit divider or barrier,146,209,238
+Derailment,142,22,189
+Struck by falling material,106,197,422
+Bridge or flyover failure,100,132,230
+Hit stationary vehicle,79,215,452
+Slab or roof collapse,73,115,175
+Electrocution,67,143,83
+Fog or poor visibility,64,135,154
+Crane failure,55,153,339
 Pothole or bad road,55,93,63
-Crane failure,54,152,339
-Fog or poor visibility,54,125,105
-Brake failure,44,22,129
-Wall collapse,31,41,21
-Gas leak,29,61,15
+Brake failure,45,30,164
+Wall collapse,33,43,26
+Gas leak,30,69,15
 Cylinder or LPG explosion,27,51,135
 Tyre burst,25,69,13
-Drunk driving,22,4,21
+Vehicle fell into gorge or water,21,63,137
+Drunk driving,21,4,21
+Level crossing,20,64,6
 Boiler explosion,20,44,47
 Drowning,20,36,0
-Level crossing,19,64,6
-Vehicle fell into gorge or water,18,63,82
 Wrong-side driving,18,33,23
 Suffocation / toxic fumes,15,50,0
 Overloading,12,21,9
 Lift / hoist failure,10,179,13
+Rear-end collision,10,15,64
 Excavation or trench collapse,10,7,41
-Rear-end collision,9,12,64
 Stampede,8,84,60
 Shuttering / formwork failure,8,53,11
 Road cave-in or subsidence,7,0,0
 Septic tank / sewer,6,8,1
 Driver fatigue,5,2,38
 Demolition failure,5,0,0
-Launching girder / segment failure,4,0,14
+Launching girder / segment failure,5,0,16
 Wet or slippery road,4,0,7
 Scaffolding failure,3,6,22
 Aircraft technical failure,2,0,6
 Fall from height,1,5,0
 Machinery entrapment,1,3,0
-Not stated,8521,24225,15131
-TOTAL,12129,33491,24193
+Not stated,8226,22383,13553
+TOTAL,11930,31950,23119
 
-"Cause identified for 3608 of 12129 accidents (29%). Causes are as first reported, not verified.",,,
+"Cause identified for 3704 of 11930 accidents (31%). Causes are as first reported, not verified.",,,
