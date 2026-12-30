@@ -1,35 +1,35 @@
 ﻿Reported Cause (standardised),Number of Accidents,People Killed,People Injured
-Overspeeding,463,1433,1253
-Overturning,459,1456,2323
+Overspeeding,467,1438,1261
+Overturning,461,1483,2323
 Building collapse,391,607,265
-Fire,305,543,399
-Driver lost control,238,437,909
-Hit while on track,215,1274,29
-Head-on collision,198,737,989
+Fire,308,551,399
+Driver lost control,241,439,911
+Hit while on track,216,1275,29
+Head-on collision,200,740,993
 Explosion / blast,190,922,307
-Hit divider or barrier,153,243,247
-Derailment,144,22,189
-Struck by falling material,107,223,422
+Hit divider or barrier,154,243,247
+Derailment,146,22,189
+Struck by falling material,109,223,422
 Bridge or flyover failure,102,132,230
 Hit stationary vehicle,81,218,452
-Slab or roof collapse,75,117,184
-Electrocution,70,145,83
-Fog or poor visibility,65,136,154
+Slab or roof collapse,77,119,311
+Electrocution,70,144,121
+Fog or poor visibility,67,139,155
 Crane failure,55,153,339
 Pothole or bad road,55,93,63
 Brake failure,45,30,164
 Wall collapse,33,43,26
-Gas leak,30,69,15
+Gas leak,31,73,15
 Cylinder or LPG explosion,27,51,135
 Tyre burst,25,69,13
+Level crossing,21,65,6
 Vehicle fell into gorge or water,21,63,137
 Drunk driving,21,4,21
-Level crossing,20,64,6
 Boiler explosion,20,44,47
 Drowning,20,36,0
 Wrong-side driving,18,33,23
 Suffocation / toxic fumes,15,50,0
-Overloading,12,21,9
+Overloading,13,22,9
 Lift / hoist failure,10,179,13
 Rear-end collision,10,15,64
 Excavation or trench collapse,10,7,41
@@ -38,14 +38,14 @@ Shuttering / formwork failure,8,53,11
 Road cave-in or subsidence,7,0,0
 Septic tank / sewer,6,8,1
 Driver fatigue,5,2,38
+Wet or slippery road,5,2,7
 Demolition failure,5,0,0
 Launching girder / segment failure,5,0,16
-Wet or slippery road,4,0,7
+Machinery entrapment,3,8,0
 Scaffolding failure,3,6,22
-Machinery entrapment,2,4,0
 Aircraft technical failure,2,0,6
 Fall from height,1,5,0
-Not stated,8792,25134,15081
-TOTAL,12551,34965,24793
+Not stated,8856,25407,15202
+TOTAL,12644,35300,25094
 
-"Cause identified for 3759 of 12551 accidents (29%). Causes are as first reported, not verified.",,,
+"Cause identified for 3788 of 12644 accidents (29%). Causes are as first reported, not verified.",,,
