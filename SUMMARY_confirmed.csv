@@ -4,7 +4,7 @@ Madhya Pradesh,roadway,,32,1,29,2,338,338
 Jharkhand,roadway,,43,0,43,0,300,67
 Assam,roadway,,27,0,27,0,299,135
 Delhi,old structure collapse,,61,4,57,0,295,74
-Rajasthan,roadway,,51,0,50,1,245,232
+Rajasthan,roadway,,52,0,51,1,249,234
 Bihar,roadway,,62,1,56,5,228,192
 Mathura,roadway,,15,0,15,0,219,36
 Aligarh,roadway,,7,0,7,0,214,2
@@ -101,9 +101,9 @@ Kota,roadway,,9,0,9,0,33,13
 Chamba,roadway,,6,0,6,0,33,26
 Assam,others,mining quarry,1,0,1,0,33,0
 Hathras,roadway,,18,0,16,2,31,62
+Sultanpur,roadway,,18,0,18,0,31,36
 Sambhal,roadway,,15,0,14,1,31,35
 Kolkata,roadway,,5,0,5,0,31,25
-Sultanpur,roadway,,17,0,17,0,30,36
 Ahmedabad,roadway,,15,0,13,2,30,18
 Baghpat,roadway,,13,0,10,3,30,141
 Greater Noida,roadway,,8,0,7,1,30,6
@@ -129,22 +129,22 @@ Haryana,roadway,,14,0,11,3,25,185
 Jammu,roadway,,14,0,11,3,25,64
 Sonipat,roadway,,14,0,14,0,25,34
 Hapur,roadway,,17,0,16,1,24,14
+Chennai,roadway,,11,0,10,1,24,4
 Alwar,roadway,,10,0,10,0,24,5
 Nanded,roadway,,5,0,4,1,24,23
 Pauri,roadway,,5,0,5,0,24,6
 Bulandshahr,roadway,,12,0,12,0,23,73
 Firozabad,roadway,,11,0,10,1,23,75
+Shamshabad,roadway,,8,0,8,0,23,0
 Pune,old structure collapse,,6,1,5,0,23,25
 Suryapet,roadway,,6,0,6,0,23,52
 Golaghat,roadway,,1,0,1,0,23,0
 Bijnor,roadway,,17,0,17,0,22,13
 Samastipur,roadway,,14,0,13,1,22,13
 Noida,roadway,,11,0,11,0,22,6
-Chennai,roadway,,10,0,9,1,22,4
 Hazaribagh,roadway,,8,0,8,0,22,15
 Odisha,roadway,,8,0,8,0,22,9
 Dausa,roadway,,7,0,7,0,22,89
-Shamshabad,roadway,,7,0,7,0,22,0
 West Bengal,train,,7,1,6,0,22,10
 Gujarat,train,,4,0,4,0,22,0
 Jagraon,roadway,,1,0,1,0,22,0
@@ -154,6 +154,7 @@ Lakhimpur,roadway,,13,0,13,0,21,36
 Etah,roadway,,12,0,12,0,21,33
 Begusarai,roadway,,11,1,9,1,21,6
 Morena,roadway,,9,0,8,1,21,4
+Amravati,roadway,,6,0,4,2,21,55
 Vizianagaram,roadway,,6,0,6,0,21,0
 Churu,roadway,,4,0,4,0,21,1
 Highways,roadway,,1,0,1,0,21,0
@@ -161,7 +162,6 @@ Ghazipur,roadway,,10,0,9,1,20,36
 Ludhiana,roadway,,10,1,9,0,20,68
 Saharanpur,roadway,,10,0,10,0,20,23
 Jind,roadway,,6,0,6,0,20,2
-Amravati,roadway,,5,0,3,2,20,55
 Hazaribagh,train,,3,1,2,0,20,1
 Jhajjar,old structure collapse,,1,0,1,0,20,0
 Thanjavur,train,,1,0,1,0,20,0
@@ -177,6 +177,7 @@ Bengaluru,others,factory manufacturing,1,0,1,0,19,0
 Bhadohi,roadway,,9,0,9,0,18,6
 Surat,roadway,,8,1,5,2,18,61
 Rishikesh,roadway,,6,0,6,0,18,50
+Rewa,roadway,,5,0,5,0,18,20
 Tamil Nadu,others,factory manufacturing,5,0,5,0,18,0
 Gurugram,old structure collapse,,2,0,2,0,18,0
 Meghalaya,others,mining quarry,2,0,2,0,18,0
@@ -187,7 +188,6 @@ Motihari,roadway,,7,0,7,0,17,2
 Satara,roadway,,7,0,6,1,17,15
 Belagavi,roadway,,5,0,5,0,17,18
 Maharashtra,old structure collapse,,4,0,4,0,17,20
-Rewa,roadway,,4,0,4,0,17,20
 Kolhapur,train,,1,0,1,0,17,0
 Muzaffarpur,roadway,,14,0,14,0,16,20
 Ajmer,roadway,,8,0,7,1,16,130
@@ -203,6 +203,7 @@ Moga,roadway,,9,0,9,0,15,5
 Chandauli,roadway,,8,0,8,0,15,2
 Palamu,roadway,,8,0,8,0,15,14
 Rohtak,roadway,,8,0,8,0,15,9
+Anantapur,roadway,,7,0,6,1,15,41
 Kochi,roadway,,7,0,7,0,15,0
 Madhepura,roadway,,6,0,6,0,15,22
 Nalanda,roadway,,6,0,6,0,15,2
@@ -214,7 +215,6 @@ Giridih,roadway,,10,0,10,0,14,15
 Varanasi,roadway,,10,0,9,1,14,25
 Fatehpur,roadway,,8,0,8,0,14,52
 Buxar,roadway,,7,0,6,1,14,32
-Anantapur,roadway,,6,0,5,1,14,41
 Jamshedpur,roadway,,6,0,6,0,14,1
 Ramgarh,roadway,,6,0,5,1,14,8
 Amreli,roadway,,5,0,4,1,14,4
@@ -254,6 +254,7 @@ Karnal,roadway,,11,1,9,1,11,17
 Amethi,roadway,,10,0,7,3,11,60
 Aurangabad,roadway,,10,0,9,1,11,44
 Assam,train,,7,0,4,3,11,71
+Latur,roadway,,6,0,5,1,11,29
 Raipur,roadway,,5,0,5,0,11,24
 Warangal,roadway,,5,0,5,0,11,4
 Balotra,roadway,,4,0,4,0,11,3
@@ -296,13 +297,13 @@ Ballia,roadway,,9,0,8,1,9,20
 Jalgaon,roadway,,7,0,6,1,9,8
 Kaimur,roadway,,7,0,6,1,9,32
 Mainpuri,roadway,,7,0,6,1,9,12
+Tirupati,roadway,,7,0,4,3,9,37
 Bathinda,roadway,,6,0,6,0,9,5
 Mahendragarh,roadway,,6,0,6,0,9,30
 Sitamarhi,roadway,,6,0,5,1,9,6
 Fatehgarh,roadway,,5,0,5,0,9,14
 Hardoi,train,,5,0,5,0,9,0
 Jharkhand,others,factory manufacturing,5,0,3,2,9,12
-Latur,roadway,,5,0,4,1,9,29
 Bhiwani,train,,4,0,4,0,9,0
 Ludhiana,others,factory manufacturing,4,0,4,0,9,3
 Andhra Pradesh,train,,3,0,3,0,9,1
@@ -394,7 +395,6 @@ Noida,train,,1,0,1,0,7,0
 Tamil Nadu,port maritime,,1,0,1,0,7,0
 Ghazipur,train,,8,3,5,0,6,1
 Kurukshetra,roadway,,7,0,6,1,6,8
-Tirupati,roadway,,6,0,3,3,6,37
 Barabanki,train,,4,0,3,1,6,4
 Korba,train,,4,0,4,0,6,5
 Mysuru,roadway,,4,0,3,1,6,44
@@ -425,6 +425,7 @@ Mancherial,roadway,,2,0,2,0,6,6
 Satara,port maritime,,2,0,2,0,6,63
 Sitapur,train,,2,0,2,0,6,0
 Surat,old structure collapse,,2,0,2,0,6,0
+Tirupati,construction ongoing,,2,0,2,0,6,2
 Uttarakhand,aviation,,2,0,1,1,6,6
 Vidisha,roadway,,2,0,2,0,6,2
 Akola,roadway,,1,0,1,0,6,1
@@ -505,6 +506,7 @@ Bareilly,roadway,,3,0,3,0,4,1
 Batala,roadway,,3,0,3,0,4,3
 Darbhanga,train,,3,0,3,0,4,2
 Dhanbad,roadway,,3,0,3,0,4,1
+Idukki,roadway,,3,0,3,0,4,9
 Kannur,roadway,,3,0,1,2,4,46
 Kashipur,roadway,,3,0,3,0,4,1
 Lucknow,train,,3,1,2,0,4,10
@@ -602,7 +604,6 @@ Durg,roadway,,2,0,2,0,3,6
 Gooty,roadway,,2,0,2,0,3,0
 Gujarat,construction ongoing,,2,0,1,1,3,4
 Guna,train,,2,0,2,0,3,0
-Idukki,roadway,,2,0,2,0,3,0
 Jaipur,construction ongoing,,2,0,1,1,3,11
 Jhunjhunu,roadway,,2,0,2,0,3,0
 Kangra,old structure collapse,,2,0,2,0,3,1
@@ -670,7 +671,6 @@ Sangli,train,,1,0,1,0,3,0
 Sidhi,roadway,,1,0,1,0,3,1
 Srivilliputhur,roadway,,1,0,1,0,3,0
 Sultanpur,old structure collapse,,1,0,1,0,3,3
-Tirupati,construction ongoing,,1,0,1,0,3,0
 Torpa,roadway,,1,0,1,0,3,1
 Tripura,roadway,,1,0,1,0,3,0
 Veraval,roadway,,1,0,1,0,3,4
