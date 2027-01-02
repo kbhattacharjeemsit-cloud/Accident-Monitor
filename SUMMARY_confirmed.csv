@@ -1,5 +1,5 @@
 ﻿City,Accident Type,Sector (others only),Number of Accidents,Near Misses,Fatal Accidents,Injury-only Accidents,People Killed,People Injured
-Delhi,roadway,,60,1,55,4,366,304
+Delhi,roadway,,61,1,56,4,367,304
 Madhya Pradesh,roadway,,32,1,29,2,338,338
 Jharkhand,roadway,,43,0,43,0,300,67
 Assam,roadway,,27,0,27,0,299,135
@@ -17,6 +17,7 @@ Karnataka,roadway,,31,1,30,0,150,92
 Maharashtra,roadway,,29,2,27,0,148,87
 Kannauj,roadway,,15,0,13,2,141,144
 Madhubani,roadway,,9,0,9,0,141,3
+Andhra Pradesh,roadway,,25,0,25,0,139,70
 Gujarat,roadway,,29,0,29,0,137,255
 Muzaffarnagar,roadway,,14,0,12,2,133,44
 Sagar,roadway,,9,0,8,1,133,35
@@ -32,11 +33,11 @@ Mumbai,train,,12,2,6,4,108,19
 Dewas,old structure collapse,,2,0,2,0,106,0
 Pune,roadway,,36,1,34,1,105,23
 Moradabad,old structure collapse,,4,1,3,0,103,1
-Andhra Pradesh,roadway,,23,0,23,0,102,50
 Saharanpur,others,factory manufacturing,2,0,2,0,102,0
 Ghatkesar,train,,2,0,2,0,101,0
 Medchal,train,,2,0,1,1,100,108
 Kanpur,roadway,,33,0,33,0,96,59
+Bihar,port maritime,,9,0,9,0,96,4
 Maharashtra,others,factory manufacturing,2,0,2,0,95,0
 Mumbai,others,fire,2,0,1,1,89,96
 Bhopal,roadway,,9,0,6,3,86,15
@@ -45,7 +46,6 @@ Unnao,roadway,,17,0,17,0,80,28
 Barabanki,roadway,,15,0,14,1,77,58
 Telangana,roadway,,22,0,21,1,76,136
 Banga,roadway,,2,0,2,0,74,0
-Bihar,port maritime,,7,0,7,0,73,4
 Bhandara,roadway,,5,0,5,0,73,14
 Tamil Nadu,roadway,,15,1,14,0,72,35
 Kadapa,train,,1,0,1,0,71,0
@@ -77,6 +77,7 @@ Ayodhya,roadway,,16,0,16,0,44,24
 Bengaluru,roadway,,20,0,20,0,43,140
 Gwalior,roadway,,7,0,7,0,43,33
 West Bengal,others,mining quarry,2,0,2,0,43,0
+Mirzapur,roadway,,13,0,13,0,42,26
 Adilabad,roadway,,2,0,2,0,42,0
 Amethi,others,factory manufacturing,2,0,2,0,41,1
 Fatehpur,old structure collapse,,3,0,3,0,40,0
@@ -86,7 +87,6 @@ Jhansi,roadway,,25,0,24,1,39,56
 Bareilly,train,,24,1,22,1,39,6
 Delhi,construction ongoing,,19,0,17,2,39,63
 Sitapur,roadway,,20,0,19,1,38,60
-Mirzapur,roadway,,12,0,12,0,38,26
 Nagar,roadway,,12,1,10,1,37,45
 Etawah,roadway,,11,0,10,1,37,15
 Yamunanagar,roadway,,8,0,8,0,37,8
@@ -100,10 +100,10 @@ Azamgarh,roadway,,18,0,18,0,33,42
 Kota,roadway,,9,0,9,0,33,13
 Chamba,roadway,,6,0,6,0,33,26
 Assam,others,mining quarry,1,0,1,0,33,0
+Kolkata,roadway,,6,0,6,0,32,26
 Hathras,roadway,,18,0,16,2,31,62
 Sultanpur,roadway,,18,0,18,0,31,36
 Sambhal,roadway,,15,0,14,1,31,35
-Kolkata,roadway,,5,0,5,0,31,25
 Ahmedabad,roadway,,15,0,13,2,30,18
 Baghpat,roadway,,13,0,10,3,30,141
 Greater Noida,roadway,,8,0,7,1,30,6
@@ -112,6 +112,7 @@ Kasganj,train,,1,0,1,0,30,0
 Ratlam,old structure collapse,,1,0,1,0,30,2
 Hyderabad,roadway,,19,0,17,2,29,25
 Patna,roadway,,16,1,14,1,29,26
+Haryana,roadway,,15,0,12,3,29,189
 Faridabad,roadway,,14,0,14,0,29,5
 Indore,roadway,,14,0,12,2,29,7
 Pilibhit,roadway,,16,0,13,3,28,25
@@ -125,7 +126,6 @@ Bahraich,roadway,,18,0,16,2,26,63
 Kaithal,roadway,,15,0,15,0,26,15
 Ambala,roadway,,12,1,11,0,26,24
 Gurugram,roadway,,14,0,14,0,25,10
-Haryana,roadway,,14,0,11,3,25,185
 Jammu,roadway,,14,0,11,3,25,64
 Sonipat,roadway,,14,0,14,0,25,34
 Hapur,roadway,,17,0,16,1,24,14
@@ -293,6 +293,7 @@ Bhind,roadway,,2,0,2,0,10,32
 Delhi,train,,2,0,2,0,10,0
 Bhiwandi,construction ongoing,,1,0,1,0,10,3
 Jind,train,,1,0,1,0,10,0
+Kolhapur,port maritime,,1,0,1,0,10,0
 Ballia,roadway,,9,0,8,1,9,20
 Jalgaon,roadway,,7,0,6,1,9,8
 Kaimur,roadway,,7,0,6,1,9,32
@@ -1279,7 +1280,6 @@ Soron,roadway,,1,0,0,1,0,1
 Srinagar,construction ongoing,,1,0,0,1,0,2
 Sukma,others,fireworks explosives,1,0,0,1,0,4
 Sumerpur,construction ongoing,,1,1,0,0,0,0
-Tamil Nadu,train,,1,1,0,0,0,0
 Telangana,train,,1,1,0,0,0,0
 Thiruvananthapuram,old structure collapse,,1,1,0,0,0,0
 Tilhar,train,,1,1,0,0,0,0
